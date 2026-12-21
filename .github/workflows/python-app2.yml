@@ -53,7 +53,7 @@ jobs:
           pip install pyarrow
           pip install fastparquet
           pip install XlsxWriter
-          pip install git+https://github.com/rongardF/tvdatafeed.git
+          pip install datafeed
 
       ####################################################
       # Verify tvDatafeed
