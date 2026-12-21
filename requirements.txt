@@ -1,3 +1,4 @@
+tradingview-datafeed
 altair==4.2.2
 pyarrow
 numpy
@@ -11,4 +12,3 @@ ta-lib
 ta-lib
 plotly
 tabulate
-tradingview-datafeed
