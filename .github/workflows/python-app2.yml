@@ -53,7 +53,7 @@ jobs:
           pip install pyarrow
           pip install fastparquet
           pip install XlsxWriter
-          pip install datafeed
+          pip install tradingview-datafeed
 
       ####################################################
       # Verify tvDatafeed
